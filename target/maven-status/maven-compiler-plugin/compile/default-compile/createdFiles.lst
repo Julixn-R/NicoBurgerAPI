@@ -1,0 +1,5 @@
+com\mycompany\nicoburgerapi\controller\RegisterServlet.class
+com\mycompany\nicoburgerapi\controller\LoginServelt.class
+com\mycompany\nicoburgerapi\resources\JakartaEE10Resource.class
+com\mycompany\nicoburgerapi\JakartaRestConfiguration.class
+com\mycompany\nicoburgerapi\model\User.class
